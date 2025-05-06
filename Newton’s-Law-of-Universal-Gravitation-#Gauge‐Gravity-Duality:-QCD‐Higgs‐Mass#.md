@@ -1,0 +1,3 @@
+Newton’s Law of Universal Gravitation
+
+The gravitational interaction strength is fundamentally determined by the surface density of space elementary quanta (SEQs) associated with a mass source. Each surface SEQ establishes a discrete gravitational conduction pathway, corresponding microscopically to a line of gravitational force. These pathways exhibit spherical divergence from the source, with their areal density decaying as r⁻² — a geometric relationship that naturally recovers the inverse-square dependence in Newton's law of universal gravitation. 
